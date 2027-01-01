@@ -1,1 +1,82 @@
-
+{
+  "v": 1,
+  "repository": "https://github.com/xingyunxiya/emmawoods-mail-integrity",
+  "releaseHash": "ae4ec3ce0e50f298e2c73c7f882228e3c50624604a888162e91c38232d6c20c8",
+  "shortHash": "ae4ec3ce0e50f298",
+  "importmaps": {
+    "indexSha256": "sha256-bNujUYu6zybiqPQEzoaEL5scOsS/nFrVxxuOrAyn2yM=",
+    "applySha256": "sha256-CAoeezyuy1VAxFm3FP+/S43owgiHbmoBwKCa5qq6foY="
+  },
+  "files": {
+    "/app.css": {
+      "bytes": 38839,
+      "sha256": "844dfe89926e2ca7bd012186b91923a3c3469105a328efdd6f3ad56222f1ef43",
+      "sha384": "sha384-VR8XhHdyaA40bQa777csNXg4+/reDi9g/m2Z4Yp/WUaYAEqFnVZVvyRPibcbBlkt"
+    },
+    "/app.js": {
+      "bytes": 109784,
+      "sha256": "1d8371d22f38584c9ffbff00d559f199847d9c9d36f01abc948c084ed9f34864",
+      "sha384": "sha384-/6B3cLiuRBETBQxKne4UVu2jvYyhAnN6C1jtn404xoG7D4VsYW8hpz7obxgTZjTy"
+    },
+    "/apply.css": {
+      "bytes": 4415,
+      "sha256": "81a186c936052ec5a37f6875dd024bd84d0019b8fed288a4424f50905172a10c",
+      "sha384": "sha384-AGArIrty8DyFTScWkDTqAetn1J9F43RoEjrJs8hi6OMqgFUeJSHlCVEdMrhebzcS"
+    },
+    "/apply.html": {
+      "bytes": 4298,
+      "sha256": "fe78bdccdbed147adb20f28bccad6c0a45009c5a490f149c731aef4112a124d0",
+      "sha384": "sha384-YsvTOJKYXpsYWevWymrYukcnCyKBh5BioL/EAkChHD6FDWfzuEmNkxq0MdCpy7+L"
+    },
+    "/apply.js": {
+      "bytes": 13849,
+      "sha256": "647ce24569fab1dffb2178943b9d0fd3bf8435ae3407b7dd3fcd127d060d9c6d",
+      "sha384": "sha384-7F+xRxmO7q8A6nWxx3TWgver26BFcgq7pboqk4RFPk63yHE+O7KE2GbXf6oZ+Nx9"
+    },
+    "/backup.js": {
+      "bytes": 9258,
+      "sha256": "ca5f4503c73b4cfb54cfc1446faeeaf588e7fac24e6b1a02c677d0cf551b79b1",
+      "sha384": "sha384-SWgHEI3wNKPU5/qyeMvIZWQaL6q2gHZ1dM2+cq3NmODKW0MQ8G5KfGndCAujRmmN"
+    },
+    "/crypto.js": {
+      "bytes": 11236,
+      "sha256": "aa4dfa8a888289230d1462e44ddea4e7c12158bc716aabdc9de8ff9a1dda3a2a",
+      "sha384": "sha384-ntfflSdjBSoVAOlH98g4H8cizXfwjifGFRXheyaLDzny1eedoKWIhj3PqSr5DpYC"
+    },
+    "/favicon.svg": {
+      "bytes": 337,
+      "sha256": "0d213793641917d4d3f574575793d64f7be0f064ec67f04d7fabe8d6891bbc20",
+      "sha384": "sha384-8NT2z8AFHX8NehChQSOgA8Yp8rrx+1TYfU/RlcVn6bsXMLmVOrbi3nQl16S/tmmc"
+    },
+    "/files.js": {
+      "bytes": 1632,
+      "sha256": "6df6457e91bbc8d20246dcdac344e9a5f6c8e9426f35ae91bdb5bb64945f5383",
+      "sha384": "sha384-2uleN4x64aZ4WMJIdzHn76juQ9sLJtQbrKfIUuf3uXxhT2Vj1odMQoUakbMm0jXR"
+    },
+    "/index.html": {
+      "bytes": 28782,
+      "sha256": "3cbe4844420a38e1c4ac73d67afb6d22b167378c8ecfa6383124559d67d39752",
+      "sha384": "sha384-HJKK6t6X06BsICJKWX7D8GahPMvTe0lN2CKeGe+06ggz3qbz2WtY1jkRLbbkk3MO"
+    },
+    "/keyring.js": {
+      "bytes": 9638,
+      "sha256": "46c913c471b7d99d0853fef61380c8a65b4936f0c432a80eb936ff4b4eccebf6",
+      "sha384": "sha384-IvC9dhYp5NeIB1prJMmt2MnGu+kgX6VJQDAcrCmqm79SO5ODk0o4YIJmiBIFJmSH"
+    },
+    "/mark.svg": {
+      "bytes": 113,
+      "sha256": "90bef3ef58e5b2884173fe5db4c2df1f784a7386cc94631f6d74c029a268b832",
+      "sha384": "sha384-SC2FbzJkeMxlT98kEfqm9kSGCZaoGXc5TS0X6CNSxvZLyzxrmeVcZrJAmNCkMU2F"
+    },
+    "/password-box.js": {
+      "bytes": 2783,
+      "sha256": "0f1d3962db9d6a13bf25134668dee73e0f8a709856e0eda4377fd85d113f6869",
+      "sha384": "sha384-tJP17UF2WjD3G33PlIv7ucAVP2NTbR1u/iYrq/kpKCkK6flit+VcSPKDSvu4AHpn"
+    },
+    "/sw.js": {
+      "bytes": 12034,
+      "sha256": "4028b64c8bc1fbc0aec1b5192419a4dfd93ebd195f10fbbbee19090310758e45",
+      "sha384": "sha384-at8sl7VvMA/wQLppy9d0mg8Oi0JFZNGBzjJD4+yWWg0hU9gIMJaoy3IOci9bREgi"
+    }
+  }
+}
